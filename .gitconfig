@@ -1,0 +1,11 @@
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+[user]
+	name = umutkucukflyr
+	email = umut.kucuk@flyrlabs.com
+
+[includeIf "gitdir:/Users/umutkucuk/Projects/personal_projects/"]
+    path = ~/.gitconfig-personal
